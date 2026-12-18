@@ -17,6 +17,7 @@ df_median = df.fillna({
 })
 
 
+
 df_random_range = df.copy()
 
 min_val = int(df_random_range['absences'].min())

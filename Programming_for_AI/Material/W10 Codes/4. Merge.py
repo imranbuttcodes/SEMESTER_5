@@ -17,9 +17,9 @@ print()
 # We merge on common demographic columns to find "dual-subject" students
 common_cols = ["school","sex","age","address","famsize","Pstatus","Medu","Fedu","Mjob","Fjob","reason","nursery","internet"]
 combined_df = pd.merge(df_mat, df_por, on=common_cols, suffixes=('_mat', '_por'))
-print(f"Students enrolled in both subjects:\n\n {combined_df.head()}")
+# print(f"Students enrolled in both subjects:\n\n {combined_df.head()}")
 
-
+print(combined_df.columns)
 # import pandas as pd
 
 # employees = pd.DataFrame({
