@@ -116,7 +116,7 @@ int main(int argc, char *argv[])
     pthread_join(t1, NULL);
     pthread_join(t2, NULL);
     pthread_join(t3, NULL);
-
+    
     printf("The average value is %.2f\n", average);
     printf("The minimum value is %d\n", minimum);
     printf("The maximum value is %d\n", maximum);
