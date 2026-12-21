@@ -49,7 +49,7 @@ evaluated_leaves = 0
 pruned_leaves = 0
 
 
-# Count leaves in a subtree
+# Count leaves in a subtree 
 def count_leaves(node):
 
     if isinstance(node, int):
