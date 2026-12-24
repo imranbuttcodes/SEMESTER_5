@@ -75,7 +75,7 @@ print(main_sales_df)
 top_5_customers = main_sales_df.groupby('Customer ID')['Total_Spent'].sum().nlargest(5)
 print("Top 5 customers by total spent:\n", top_5_customers)
 
-pivot_table =pd.pivot_table(main_sales_df,values='Total_Spent', columns='DayOfWeek', index='Month', aggfunc='mean')
+pivot_table =pd.pivot_table(main_sales_df,values='Total_Spent', columns='Month', index='DayOfWeek', aggfunc='mean')
 print('Pivot table\n')
 print(pivot_table)
 
@@ -105,7 +105,7 @@ europe_sales = main_sales_df[
 ]['Total_Spent'].dropna()
 
 t_statistic, p_value = st.ttest_ind(
-    uk_sales,
+    uk_sales, 
     europe_sales,
     equal_var=False
 )
